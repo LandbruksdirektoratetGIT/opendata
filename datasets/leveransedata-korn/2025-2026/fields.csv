@@ -1,0 +1,21 @@
+shortname,name,content
+orgnr,Organisasjonsnummer,
+komnr,Kommunenummer,
+hvete_mat,Hvete mat kg,
+hvete_for,Hvete fôr kg,
+hvete_sakorn,Hvete såkorn kg,
+rug_mat,Rug mat kg,
+rug_for,Rug fôr kg,
+rug_sakorn,Rug såkorn kg,
+bygg,Bygg kg,
+bygg_sakorn,Bygg såkorn kg,
+havre,Havre kg,
+havre_sakorn,Havre såkorn kg,
+rughvete_for,Rughvete fôr kg,
+rughvete_sakorn,Rughvete såkorn kg,
+erter,Erter kg,
+erter_sakorn,Erter såkorn kg,
+oljefro,Oljefrø kg,
+oljefro_sakorn,Oljefrø såkorn kg,
+akerbonner,	Akerbønner kg	
+akerbonner_sakorn, Akerbønner såkorn kg	
